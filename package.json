@@ -1,0 +1,61 @@
+{
+  "name": "cookieconsent-services",
+  "version": "0.1.0",
+  "description": "Translated names, descriptions and cookie lists for the services in the vanilla-cookieconsent (CookieConsent v3) preferences window.",
+  "keywords": [
+    "cookieconsent",
+    "vanilla-cookieconsent",
+    "cookie-consent",
+    "cookie-banner",
+    "gdpr",
+    "eprivacy",
+    "consent",
+    "translation",
+    "i18n"
+  ],
+  "license": "MIT",
+  "author": "DarkPixel (https://dark-pixel.com)",
+  "homepage": "https://github.com/bydarkpixel/cookieconsent-services#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bydarkpixel/cookieconsent-services.git"
+  },
+  "bugs": "https://github.com/bydarkpixel/cookieconsent-services/issues",
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./style.css": "./src/style.css",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "types": "tsc -p test/types",
+    "lint": "eslint . && prettier --check .",
+    "format": "eslint --fix . && prettier --write .",
+    "demo": "node demo/server.js"
+  },
+  "peerDependencies": {
+    "vanilla-cookieconsent": "^3.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vanilla-cookieconsent": "^3.3.1"
+  }
+}

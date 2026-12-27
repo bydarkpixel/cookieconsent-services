@@ -1,0 +1,73 @@
+{
+    "consentModal": {
+        "title": "إعدادات ملفات تعريف الارتباط",
+        "description": "نستخدم ملفات تعريف الارتباط.",
+        "acceptAllBtn": "قبول الكل",
+        "acceptNecessaryBtn": "رفض الكل",
+        "showPreferencesBtn": "الإعدادات"
+    },
+    "preferencesModal": {
+        "title": "إعدادات ملفات تعريف الارتباط",
+        "acceptAllBtn": "قبول الكل",
+        "acceptNecessaryBtn": "رفض الكل",
+        "savePreferencesBtn": "حفظ",
+        "closeIconLabel": "إغلاق",
+        "serviceCounterLabel": "خدمة|خدمات",
+        "serviceCookieHeaders": {
+            "name": "الملف",
+            "purpose": "الغرض",
+            "duration": "المدة"
+        },
+        "sections": [
+            {
+                "title": "اختيارك",
+                "description": "اختر الخدمات التي يمكنها حفظ ملفات تعريف الارتباط في متصفحك."
+            },
+            {
+                "title": "ضرورية",
+                "description": "لا يعمل الموقع بدونها.",
+                "linkedCategory": "necessary"
+            },
+            {
+                "title": "الإحصاءات والوسائط",
+                "description": "تساعدنا على تحسين الموقع.",
+                "linkedCategory": "analytics",
+                "services": {
+                    "matomo": {
+                        "label": "Matomo",
+                        "description": "يحسب الزيارات. تبقى البيانات على خادمنا.",
+                        "cookieTable": {
+                            "caption": "ملفان",
+                            "body": [
+                                {
+                                    "name": "_pk_id",
+                                    "purpose": "التعرف على الزائر العائد",
+                                    "duration": "13 شهرًا"
+                                },
+                                {
+                                    "name": "_pk_ses",
+                                    "purpose": "جمع صفحات الزيارة الواحدة",
+                                    "duration": "30 دقيقة"
+                                }
+                            ]
+                        }
+                    },
+                    "youtube": {
+                        "label": "YouTube",
+                        "description": "يشغل مقاطع الفيديو. تتلقى Google عنوان IP الخاص بك.",
+                        "cookieTable": {
+                            "caption": "ملف واحد",
+                            "body": [
+                                {
+                                    "name": "VISITOR_INFO1_LIVE",
+                                    "purpose": "تقدير سرعة الاتصال",
+                                    "duration": "6 أشهر"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,59 @@
+#cc-main .pm__service:has(.pm__service-desc, .pm__service-cookies),
+#cc-main .pm__service:has(.pm__service-desc, .pm__service-cookies) .pm__service-header {
+    align-items: flex-start;
+}
+
+#cc-main .pm__service:has(.pm__service-desc, .pm__service-cookies) {
+    padding-block: 0.8em;
+}
+
+#cc-main .pm__service:has(.pm__service-desc, .pm__service-cookies) .pm__service-icon {
+    flex-shrink: 0;
+    margin-top: 0.45em;
+}
+
+/* Lets a wide table shrink instead of pushing the switch out of the window. */
+#cc-main .pm__service-title {
+    min-width: 0;
+}
+
+#cc-main .pm__service-title:has(.pm__service-desc, .pm__service-cookies) {
+    color: var(--cc-primary-color);
+    font-weight: 600;
+}
+
+#cc-main .pm__service-desc,
+#cc-main .pm__service-cookies {
+    display: block;
+    margin-top: 0.35em;
+    color: var(--cc-secondary-color);
+    font-size: 0.95em;
+    font-weight: 400;
+    line-height: 1.5em;
+}
+
+#cc-main .pm__service-cookies > summary {
+    display: list-item;
+    width: fit-content;
+    padding-block: 0.2em;
+    color: var(--cc-primary-color);
+    cursor: pointer;
+}
+
+#cc-main .pm__service-cookies .pm__section-table {
+    margin-top: 0.35em;
+}
+
+#cc-main .pm__service-cookies :is(.pm__table-th, .pm__table-td) {
+    padding: 0.4em 0.8em 0.4em 0;
+}
+
+#cc-main.cc--rtl .pm__service-cookies :is(.pm__table-th, .pm__table-td) {
+    padding: 0.4em 0 0.4em 0.8em;
+}
+
+/* Keeps a cookie name such as `_ga` readable inside a right-to-left text. */
+#cc-main.cc--rtl .pm__service-cookies .pm__table-td > div {
+    text-align: right;
+    unicode-bidi: plaintext;
+}

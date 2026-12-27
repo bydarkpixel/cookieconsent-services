@@ -1,0 +1,73 @@
+{
+    "consentModal": {
+        "title": "Cookie settings",
+        "description": "We use cookies.",
+        "acceptAllBtn": "Accept all",
+        "acceptNecessaryBtn": "Reject all",
+        "showPreferencesBtn": "Settings"
+    },
+    "preferencesModal": {
+        "title": "Cookie settings",
+        "acceptAllBtn": "Accept all",
+        "acceptNecessaryBtn": "Reject all",
+        "savePreferencesBtn": "Save",
+        "closeIconLabel": "Close",
+        "serviceCounterLabel": "service|services",
+        "serviceCookieHeaders": {
+            "name": "Cookie",
+            "purpose": "Purpose",
+            "duration": "Expires"
+        },
+        "sections": [
+            {
+                "title": "Your choice",
+                "description": "Choose which services may store cookies in your browser."
+            },
+            {
+                "title": "Necessary",
+                "description": "The site does not work without them.",
+                "linkedCategory": "necessary"
+            },
+            {
+                "title": "Statistics and media",
+                "description": "They help us to improve the site.",
+                "linkedCategory": "analytics",
+                "services": {
+                    "matomo": {
+                        "label": "Matomo",
+                        "description": "Counts visits. The data stays on our own server.",
+                        "cookieTable": {
+                            "caption": "2 cookies",
+                            "body": [
+                                {
+                                    "name": "_pk_id",
+                                    "purpose": "Recognises a returning visitor",
+                                    "duration": "13 months"
+                                },
+                                {
+                                    "name": "_pk_ses",
+                                    "purpose": "Groups the pages of one visit",
+                                    "duration": "30 minutes"
+                                }
+                            ]
+                        }
+                    },
+                    "youtube": {
+                        "label": "YouTube",
+                        "description": "Plays videos. Google receives your IP address.",
+                        "cookieTable": {
+                            "caption": "1 cookie",
+                            "body": [
+                                {
+                                    "name": "VISITOR_INFO1_LIVE",
+                                    "purpose": "Estimates your connection speed",
+                                    "duration": "6 months"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
