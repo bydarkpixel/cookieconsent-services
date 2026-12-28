@@ -1,6 +1,6 @@
 {
   "name": "cookieconsent-services",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Translated names, descriptions and cookie lists for the services in the vanilla-cookieconsent (CookieConsent v3) preferences window.",
   "keywords": [
     "cookieconsent",
