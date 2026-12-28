@@ -71,8 +71,8 @@ function findText(sections, category, name) {
 }
 
 function warnAboutUnknownServices(sections, services) {
-    sections.forEach(({ linkedCategory, services: texts = {} }) => {
-        Object.keys(texts)
+    sections.forEach(({ linkedCategory, services: texts }) => {
+        Object.keys(texts ?? {})
             .filter((key) => !services.some(({ category, name }) => category === linkedCategory && name === key))
             .forEach((key) => {
                 console.warn(
@@ -156,11 +156,11 @@ async function fetchTranslation(url) {
 }
 
 function listServices(originals, copies) {
-    return Object.entries(originals).flatMap(([category, { services = {} }]) =>
-        Object.entries(services).map(([name, { label }]) => ({
+    return Object.entries(originals).flatMap(([category, { services }]) =>
+        Object.entries(services ?? {}).map(([name, service]) => ({
             category,
             name,
-            defaultLabel: label || name,
+            defaultLabel: service?.label || name,
             target: copies[category].services[name],
         })),
     );

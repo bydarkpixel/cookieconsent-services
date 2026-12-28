@@ -244,3 +244,13 @@ test('a text for an unknown service gives a warning', async () => {
     assert.equal(console.warn.mock.callCount(), 1);
     assert.match(console.warn.mock.calls[0].arguments[0], /"matomoo".*"analytics"/);
 });
+
+test('a translation from a CMS can have "services": null', async () => {
+    const translated = translation('Cookies', null);
+
+    translated.preferencesModal.sections[0].services = null;
+
+    await run(config({ en: translated }));
+
+    assert.deepEqual(serviceNames(), ['Matomo', 'clarity']);
+});
