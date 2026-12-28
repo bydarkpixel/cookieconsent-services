@@ -15,7 +15,7 @@ It works with the original library, not a fork of it.
 ## Install
 
 ```sh
-npm install vanilla-cookieconsent github:bydarkpixel/cookieconsent-services
+npm install vanilla-cookieconsent github:bydarkpixel/cookieconsent-services#v0.1.1
 ```
 
 You need `vanilla-cookieconsent` 3.1 or newer.
@@ -116,6 +116,10 @@ A service without texts looks the same as before. If a translation describes a s
 git clone https://github.com/bydarkpixel/cookieconsent-services
 cd cookieconsent-services && npm install && npm run demo
 ```
+
+## Help
+
+Questions and bugs: [open an issue](https://github.com/bydarkpixel/cookieconsent-services/issues). If you want somebody to set this up for you, write to [DarkPixel](https://dark-pixel.com).
 
 ## License
 
