@@ -96,18 +96,22 @@ function renderService({ defaultLabel, text, cookieHeaders }) {
 
     const details = [
         description && `<div class="pm__service-desc">${description}</div>`,
-        cookieTable?.body?.length > 0 && renderCookieTable({ headers: cookieHeaders, ...cookieTable }),
+        cookieTable?.body?.length > 0 &&
+            renderCookieTable({ ...cookieTable, headers: cookieTable.headers ?? cookieHeaders }),
     ].filter(Boolean);
 
     return (label || defaultLabel) + details.join('');
 }
 
 function renderCookieTable({ caption, headers, body }) {
+    // An exception here would leave the visitor without the whole cookie banner.
     if (!headers) {
-        throw new Error(
-            '[cookieconsent-services] A cookie table needs headers: set `headers` in the table ' +
-                'or `serviceCookieHeaders` in `preferencesModal`.',
+        console.error(
+            '[cookieconsent-services] A cookie table is left out because it has no headers: set `headers` in the ' +
+                'table or `serviceCookieHeaders` in `preferencesModal`.',
         );
+
+        return '';
     }
 
     const table = [
