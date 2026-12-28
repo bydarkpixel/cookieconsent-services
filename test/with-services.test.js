@@ -140,11 +140,21 @@ describe('cookie tables', () => {
         assert.equal(document.querySelector('.pm__service table'), null);
     });
 
-    test('without headers explain what is missing', async () => {
-        assert.throws(
-            () => withServices(config({ en: translation('Cookies', { matomo: { cookieTable: { body } } }) })),
-            /serviceCookieHeaders/,
-        );
+    test('are left out without headers, and the banner still works', async () => {
+        const error = mock.method(console, 'error', () => {});
+
+        await tableOf({ body });
+
+        assert.equal(error.mock.callCount(), 1);
+        assert.match(error.mock.calls[0].arguments[0], /serviceCookieHeaders/);
+        assert.equal(document.querySelector('.pm__service table'), null);
+        assert.deepEqual(serviceNames(), ['Matomo', 'clarity']);
+    });
+
+    test('use the shared headers when their own are empty in the JSON', async () => {
+        await tableOf({ headers: null, body }, { serviceCookieHeaders: headers });
+
+        assert.equal(document.querySelectorAll('.pm__service th').length, 2);
     });
 });
 
