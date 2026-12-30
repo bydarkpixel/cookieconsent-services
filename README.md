@@ -15,7 +15,7 @@ It works with the original library, not a fork of it.
 ## Install
 
 ```sh
-npm install vanilla-cookieconsent github:bydarkpixel/cookieconsent-services#v0.1.1
+npm install vanilla-cookieconsent cookieconsent-services
 ```
 
 You need `vanilla-cookieconsent` 3.1 or newer.
